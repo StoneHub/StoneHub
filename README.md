@@ -32,8 +32,16 @@ I contribute to Splats, a native Gaussian splat viewer for Mac, iPad, and iPhone
 
 ### Android
 
-- [PickMyRoute](https://github.com/StoneHub/PickMyRoute): navigation that routes through the roads you choose, built with Jetpack Compose, Hilt, and Google Maps
+My signed Android apps install and update through my personal [F-Droid repository](https://monroes.tech/software/android/) ([repo build & signing workflow](https://github.com/StoneHub/fdroid), `https://monroes.tech/fdroid/repo`). Public open-source Android repositories include:
+
+- [CMF Companion](https://github.com/StoneHub/CMF-Companion): open companion app for the CMF Watch 3 Pro
+- [Simple Home](https://github.com/StoneHub/SimpleHomeScreen): calm, dashboard-first Android home screen with automatically sorted category pages
+- [Connect Android](https://github.com/StoneHub/connect-android): wireless debugging tile and widget paired with the Connect Android Mac app
+- [Jot Model Lab](https://github.com/StoneHub/jot-android): on-device dictation and cleanup test bench for Snapdragon 8 Elite Gen 5 NPUs
 - [Screen Timeout Tile](https://github.com/StoneHub/screen-timeout-tile): Quick Settings tile that toggles screen timeout
+- [USB Debug Toggle](https://github.com/StoneHub/DevMode-tile): Quick Settings tile and widget for USB debugging
+- [Camera Color Palette](https://github.com/StoneHub/Camera_Color_Pallet_App): extract dominant scene colors and hex codes from the camera
+- [PickMyRoute](https://github.com/StoneHub/PickMyRoute): navigation that routes through the roads you choose, built with Jetpack Compose, Hilt, and Google Maps
 
 ## Background
 
@@ -47,6 +55,7 @@ I contribute to Splats, a native Gaussian splat viewer for Mac, iPad, and iPhone
 - [Portfolio](https://monroes.tech)
 - [Resume](https://monroes.info)
 - [Software catalog](https://monroes.tech/software)
+- [Android apps (F-Droid)](https://monroes.tech/software/android/)
 - [Flying Changes Farm](https://flyingchangesfarm.net)
 - [LinkedIn](https://www.linkedin.com/in/monroe-stone-0a7920137/)
 
