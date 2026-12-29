@@ -36,12 +36,12 @@ My signed Android apps install and update through my personal [F-Droid repositor
 
 - [CMF Companion](https://github.com/StoneHub/CMF-Companion): open companion app for the CMF Watch 3 Pro
 - [Simple Home](https://github.com/StoneHub/SimpleHomeScreen): calm, dashboard-first Android home screen with automatically sorted category pages
-- [Connect Android](https://github.com/StoneHub/connect-android): wireless debugging tile and widget paired with the Connect Android Mac app
+- [TailOps](https://github.com/StoneHub/tailops-monitor): sends verification codes to a Mac over Tailscale and reconnects wireless debugging from a widget or tile, paired with the TailOps Mac app
 - [Jot Model Lab](https://github.com/StoneHub/jot-android): on-device dictation and cleanup test bench for Snapdragon 8 Elite Gen 5 NPUs
 - [Screen Timeout Tile](https://github.com/StoneHub/screen-timeout-tile): Quick Settings tile that toggles screen timeout
 - [USB Debug Toggle](https://github.com/StoneHub/DevMode-tile): Quick Settings tile and widget for USB debugging
 - [Camera Color Palette](https://github.com/StoneHub/Camera_Color_Pallet_App): extract dominant scene colors and hex codes from the camera
-- [PickMyRoute](https://github.com/StoneHub/PickMyRoute): navigation that routes through the roads you choose, built with Jetpack Compose, Hilt, and Google Maps
+- [PickMyRoute](https://github.com/StoneHub/PickMyRoute): navigation that builds the route around the roads you want to drive, using OpenStreetMap, with no account or API key
 
 ## Background
 
